@@ -1,0 +1,44 @@
+{
+  "hash": "3f428590",
+  "configHash": "476a4881",
+  "lockfileHash": "84054f6c",
+  "browserHash": "d8e42a4b",
+  "optimized": {
+    "framer-motion": {
+      "src": "../../framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "eb491311",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.mjs",
+      "file": "lucide-react.js",
+      "fileHash": "1359ac45",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "43b2b552",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "a592fcb8",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "cf38d8ff",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "react-D1_2JEJz": {
+      "file": "react-D1_2JEJz.js",
+      "isDynamicEntry": false
+    }
+  }
+}

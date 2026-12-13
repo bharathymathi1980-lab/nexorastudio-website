@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/ASUS/Documents/Codex/2026-12-12/files-pasted-by-the-user-codex",
+  "configFile": null,
+  "mode": "development",
+  "pid": 23608,
+  "startTime": "win32:639326964634915395",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}

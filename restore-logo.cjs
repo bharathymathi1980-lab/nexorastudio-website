@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const p='src/main.jsx';let s=fs.readFileSync(p,'utf8');s=s.replaceAll('<span className="brand-mark">N</span>','<span className="brand-mark"><img className="brand-logo" src="/nexora-logo.png?v=4" alt="" /></span>').replaceAll('NX”01','NX—01');fs.writeFileSync(p,s,'utf8');
